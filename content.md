@@ -6,7 +6,7 @@
 
 從日常觀察、使用者故事與真實情境出發，設計清楚、溫暖且能被持續使用的數位產品——不只是交付一份設計稿，而是把它做到能被實際使用。
 
-**5 個 UX 案例・3 個 AI 協作實作產品・InnoConnect+ 企業金獎**
+**5 個 UX 案例・6 個 AI 協作實作產品・InnoConnect+ 企業金獎**
 
 - [View Projects](#work)
 - [Let's Connect](#contact)
@@ -15,6 +15,30 @@
 ## Vibe Coding {#vibe-coding .projects}
 
 > Built end-to-end with AI
+
+### Scratchy
+
+國中 Scratch 作業的自動批改網站。系統會在背景**實際執行學生的程式**，跟範例解答逐一比對，學生交出作業當下就看得到分數明細；老師複核、調整後才正式公布。目前 8 年級 8 個班的 Scratch 作業都交到這裡。
+
+#EdTech #自動批改 #AI協作
+
+![Project cover](images/Scratchy/index.png)
+
+### 課程網站模板 Teaching Site Template
+
+把每天上課用的教學網站拿掉課程內容，做成**公開模板**：不會寫程式的老師照著說明，大約 30 分鐘就能架好自己的課程網站，不限科目。附老師後台、依班級顯示內容，以及可以直接貼給 AI 的提示詞。
+
+#公開模板 #非技術使用者 #GitHubPages
+
+![Project cover](images/Teaching_Template/index.png)
+
+### Sophavia
+
+為自學者設計的學習管理工具，把目標、讀書計畫、筆記和資源庫放在同一個地方，已經上線。針對訪談中最明顯的痛點「動力不足」，加入 LINE 提醒、錯題間隔複習，並把讀書時數畫成**「一個目標一棵欒樹」**的智慧林。
+
+#自學工具 #遊戲化設計 #產品迭代
+
+![Project cover](images/Sophavia/index.png)
 
 ### Portfolio System
 
@@ -112,11 +136,11 @@
 
 ### 已掌握：Vibe Coding 實戰
 
-從 0 到 1 打造三個真實上線的產品——這個作品集網站、Petal Log，以及每天在課堂上使用的教學網站，涵蓋需求釐清、介面設計到前端實作的完整流程。
+從 0 到 1 打造六個真實上線的產品：這個作品集網站、Petal Log、每天上課用的教學網站、從教學網站拆出來的公開模板、批改 Scratch 作業的 Scratchy，以及自學工具 Sophavia。做的次數多了，也整理出一套固定的流程：先寫規格和決策紀錄，拆成小任務逐一實作，每一項都經過程式碼審查和自動化測試，最後自己實際操作一遍才算完成。
 
 ### 學習中：系統化精進
 
-2026 年完成 Google 數位人才探索計畫「AI 職場通識」與「數位行銷」兩個學程，並取得 [Gemini Certified Educator](https://edu.google.accredible.com/e2cd776d-e993-414a-b394-e7f2d4a8443c) 認證；目前正在準備 AI-901 證照，把單次的 Vibe Coding 經驗整理成可複製、可延伸的方法。
+2026 年完成 Google 數位人才探索計畫「AI 職場通識」與「數位行銷」兩個學程，並取得 [Gemini Certified Educator](https://edu.google.accredible.com/e2cd776d-e993-414a-b394-e7f2d4a8443c) 認證；目前正在準備 AI-901 證照，也把常用的 AI 協作方法整理成自己的 Claude Code 技能庫，讓每次的經驗都能被重複使用、持續延伸。
 
 [![Google 數位人才探索計畫 AI 職場通識學程結業證書](images/certs/ai-generalists-zh-thumb.webp)](images/certs/ai-generalists-zh.webp) [![Google 數位人才探索計畫 數位行銷學程結業證書](images/certs/digital-marketing-zh-thumb.webp)](images/certs/digital-marketing-zh.webp) [![Gemini Certified Educator 證書](images/certs/gemini-educator-thumb.webp)](images/certs/gemini-educator.webp)
 

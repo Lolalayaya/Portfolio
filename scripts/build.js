@@ -503,7 +503,8 @@ let currentLangSuffix = "";
 function projectHrefForTitle(title, index) {
   const normalized = title.trim().toLowerCase();
   const match = projectPages.find((project) => project.title.trim().toLowerCase() === normalized);
-  const project = match || projectPages[index];
+  // Only link a card whose title matches a case study's title; cards without one stay unlinked.
+  const project = match;
   if (!project) return "";
   const hasEn = enProjectPages.some((entry) => entry.slug === project.slug);
   const suffix = currentLangSuffix === ".en" && hasEn ? ".en" : "";

@@ -6,7 +6,7 @@ Defining problems through user research, then shipping them into real products w
 
 Rooted in everyday observations, real user stories, and honest context — designing digital products that are clear, warm, and built to be actually used, not just handed off as a design file.
 
-**5 UX Case Studies・InnoConnect+ Gold Award・3 AI-Collaborated Products Shipped**
+**5 UX Case Studies・InnoConnect+ Gold Award・6 AI-Collaborated Products Shipped**
 
 - [View Projects](#work)
 - [Let's Connect](#contact)
@@ -15,6 +15,30 @@ Rooted in everyday observations, real user stories, and honest context — desig
 ## Vibe Coding {#vibe-coding .projects}
 
 > Built end-to-end with AI
+
+### Scratchy
+
+An auto-grader for middle-school Scratch homework. It **actually runs each student's project** in the background and compares it with the reference solution, so students see a score breakdown the moment they submit; I review and adjust before grades are released. All 8 of my 8th-grade classes now submit their Scratch homework here.
+
+#EdTech #AutoGrading #AICollaboration
+
+![Project cover](images/Scratchy/index.png)
+
+### 課程網站模板 Teaching Site Template
+
+I stripped the course content out of my everyday teaching site and turned it into a **public template**: following the guide, a teacher with no coding background can set up their own course site in about 30 minutes, for any subject. It comes with an admin panel, per-class content, and ready-made prompts to paste into an AI chatbot.
+
+#PublicTemplate #NonTechnicalUsers #GitHubPages
+
+![Project cover](images/Teaching_Template/index.png)
+
+### Sophavia
+
+A learning manager for self-directed learners that keeps goals, study plans, notes, and resources in one place, now live. To address the strongest pain point from interviews, low motivation, I added LINE reminders, spaced review of mistakes, and a "wisdom forest" where **each goal grows its own golden rain tree** from logged study hours.
+
+#SelfLearning #Gamification #ProductIteration
+
+![Project cover](images/Sophavia/index.png)
 
 ### Portfolio System
 
@@ -112,11 +136,11 @@ In design, I believe understanding the real need matters more than rushing to a 
 
 ### Mastered: Vibe Coding in Practice
 
-Built three real, shipped products from zero to one — this portfolio site, Petal Log, and the course website I use in class every day — covering the full loop from clarifying requirements to interface design to frontend implementation.
+Built six real, shipped products from zero to one: this portfolio site, Petal Log, the course website I use in class every day, a public template spun off from it, Scratchy for grading Scratch homework, and Sophavia for self-learners. Along the way I settled into a repeatable process: write the spec and decision records first, split the work into small tasks, put each one through code review and automated tests, and only call it done after I've used it myself.
 
 ### In Progress: Systematic Deepening
 
-In 2026 I completed the AI for Generalists and Digital Marketing tracks of Google's Digital Talent Exploration Program and earned the [Gemini Certified Educator](https://edu.google.accredible.com/e2cd776d-e993-414a-b394-e7f2d4a8443c) certification. I'm now preparing for the AI-901 exam, turning one-off Vibe Coding experience into a method that's repeatable and extensible.
+In 2026 I completed the AI for Generalists and Digital Marketing tracks of Google's Digital Talent Exploration Program and earned the [Gemini Certified Educator](https://edu.google.accredible.com/e2cd776d-e993-414a-b394-e7f2d4a8443c) certification. I'm now preparing for the AI-901 exam, and I've collected the AI collaboration methods I rely on into my own Claude Code skill library, so each project's lessons can be reused and extended.
 
 [![Google Digital Talent Exploration Program — AI for Generalists certificate](images/certs/ai-generalists-en-thumb.webp)](images/certs/ai-generalists-en.webp) [![Google Digital Talent Exploration Program — Digital Marketing certificate](images/certs/digital-marketing-en-thumb.webp)](images/certs/digital-marketing-en.webp) [![Gemini Certified Educator certificate](images/certs/gemini-educator-thumb.webp)](images/certs/gemini-educator.webp)
 
