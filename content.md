@@ -4,58 +4,12 @@
 
 用使用者研究定義問題，用 AI 協作把它做成真正能上線的產品。
 
-從日常觀察、使用者故事與真實情境出發，設計清楚、溫暖且能被持續使用的數位產品——不只是交付一份設計稿，而是把它做到能被實際使用。
+從日常觀察、使用者故事與真實情境出發，設計清楚、溫暖且能被持續使用的數位產品——不只是交付一份設計稿，而是把它做到能被實際使用。做過的題目橫跨教育、保險、醫療、電商與衛教。
 
-**5 個 UX 案例・6 個 AI 協作實作產品・InnoConnect+ 企業金獎**
+**5 個 UX 案例・5 個上線的 AI 協作產品・InnoConnect+ 企業金獎**
 
 - [View Projects](#work)
 - [Let's Connect](#contact)
----
-
-## Vibe Coding {#vibe-coding .projects}
-
-> Built end-to-end with AI
-
-### Scratchy
-
-國中 Scratch 作業的自動批改網站。系統會在背景**實際執行學生的程式**，跟範例解答逐一比對，學生交出作業當下就看得到分數明細；老師複核、調整後才正式公布。目前 8 年級 8 個班的 Scratch 作業都交到這裡。
-
-#EdTech #自動批改 #AI協作
-
-![Project cover](images/Scratchy/index.png)
-
-### 課程網站模板 Teaching Site Template
-
-把每天上課用的教學網站拿掉課程內容，做成**公開模板**：不會寫程式的老師照著說明，大約 30 分鐘就能架好自己的課程網站，不限科目。附老師後台、依班級顯示內容，以及可以直接貼給 AI 的提示詞。
-
-#公開模板 #非技術使用者 #GitHubPages
-
-![Project cover](images/Teaching_Template/index.png)
-
-### Sophavia
-
-為自學者設計的學習管理工具，把目標、讀書計畫、筆記和資源庫放在同一個地方，已經上線。針對訪談中最明顯的痛點「動力不足」，加入 LINE 提醒、錯題間隔複習，並把讀書時數畫成**「一個目標一棵欒樹」**的智慧林。
-
-#自學工具 #遊戲化設計 #產品迭代
-
-![Project cover](images/Sophavia/index.png)
-
-### Portfolio System
-
-以 Markdown 管理作品集內容，透過**自製的 build 腳本**自動產生網頁，降低更新成本並保留視覺一致性。
-
-#MarkdownCMS #靜態網站產生器 #AI協作
-
-![Project cover](images/Portfolio/index.png)
-
-### Petal Log
-
-以產品設計流程，結合 UX 方法與 **AI Vibe Coding** 完成一個簡易紀錄女性生理期的網站，從原型到 MVP 一次到位並實際上線。
-
-#VibeCoding #使用者研究 #MVP
-
-![Project cover](images/petal.jpg)
-
 ---
 
 ## Work {#work .projects}
@@ -64,7 +18,7 @@
 
 ### 柔雅老師的資訊柑仔店 Lola's IT Class Website
 
-把易用性測試包進國中資訊課，從 **18 個班**的實際操作中找出學生卡住的地方，再自己把發現做成改版並上線。
+把易用性測試包進國中資訊課，讓 **18 個班**實際操作。8 年級交作業那題，**124 人說自己找到了，真正找對的只有 70 人**；我再把這些發現做成改版並上線。
 
 #易用性測試 #使用者研究 #AI協作
 
@@ -101,6 +55,53 @@
 #服務藍圖 #易用性測試 #電商優化
 
 ![Project cover](images/Innovation_and_Design_Thinking/index.png)
+
+---
+
+## AI 協作實作 {#vibe-coding .projects}
+
+> Built end-to-end with AI
+
+### Scratchy
+
+國中 Scratch 作業的自動批改網站。系統會在背景**實際執行學生的程式**，跟範例解答逐一比對，學生交出作業當下就看得到分數明細；老師複核、調整後才正式公布。目前 8 年級 8 個班的 Scratch 作業都交到這裡。
+
+#EdTech #自動批改 #AI協作
+
+![Project cover](images/Scratchy/index.png)
+
+### 課程網站模板 Teaching Site Template
+
+**進行中。**其他老師也想要課程網站，我先訪談第一位使用者：一位不會寫程式的國中老師。她不是沒有內容，而是覺得「放上去很麻煩」，所以設計原則定為**「上傳要比不放還輕鬆」**，再整理出 Sitemap、功能優先順序與權限矩陣。下一步是做粗版原型，觀察她實際更新一次要花多久。
+
+#需求訪談 #資訊架構 #非技術使用者
+
+![Project cover](images/Teaching_Template/index.png)
+
+### Sophavia
+
+為自學者設計的學習管理工具，把目標、讀書計畫、筆記和資源庫放在同一個地方，已經上線。從我自己自學時「動力不足」的痛點出發，加入 LINE 提醒、錯題間隔複習，並把讀書時數畫成**「一個目標一棵欒樹」**的智慧林。
+
+#自學工具 #遊戲化設計 #產品迭代
+
+![Project cover](images/Sophavia/index.png)
+
+### Portfolio System
+
+以 Markdown 管理作品集內容，透過**自製的 build 腳本**自動產生網頁，降低更新成本並保留視覺一致性。
+
+#MarkdownCMS #靜態網站產生器 #AI協作
+
+![Project cover](images/Portfolio/index.png)
+
+### Petal Log
+
+以產品設計流程，結合 UX 方法與 **AI Vibe Coding** 完成一個簡易紀錄女性生理期的網站，從原型到 MVP 一次到位並實際上線。
+
+#VibeCoding #使用者研究 #MVP
+
+![Project cover](images/petal.jpg)
+
 ---
 
 ## About {#about .about}
@@ -136,7 +137,7 @@
 
 ### 已掌握：Vibe Coding 實戰
 
-從 0 到 1 打造六個真實上線的產品：這個作品集網站、Petal Log、每天上課用的教學網站、從教學網站拆出來的公開模板、批改 Scratch 作業的 Scratchy，以及自學工具 Sophavia。做的次數多了，也整理出一套固定的流程：先寫規格和決策紀錄，拆成小任務逐一實作，每一項都經過程式碼審查和自動化測試，最後自己實際操作一遍才算完成。
+從 0 到 1 打造五個真實上線的產品：這個作品集網站、Petal Log、每天上課用的教學網站、批改 Scratch 作業的 Scratchy，以及自學工具 Sophavia；另外正在把教學網站做成其他老師也能用的模板。做的次數多了，也整理出一套固定的流程：先寫規格和決策紀錄，拆成小任務逐一實作，每一項都經過程式碼審查和自動化測試，最後自己實際操作一遍才算完成。
 
 ### 學習中：系統化精進
 

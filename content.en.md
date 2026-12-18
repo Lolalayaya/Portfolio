@@ -4,58 +4,12 @@
 
 Defining problems through user research, then shipping them into real products with AI collaboration.
 
-Rooted in everyday observations, real user stories, and honest context — designing digital products that are clear, warm, and built to be actually used, not just handed off as a design file.
+Rooted in everyday observations, real user stories, and honest context — designing digital products that are clear, warm, and built to be actually used, not just handed off as a design file. My projects span education, insurance, healthcare, e-commerce, and health education.
 
-**5 UX Case Studies・InnoConnect+ Gold Award・6 AI-Collaborated Products Shipped**
+**5 UX Case Studies・InnoConnect+ Gold Award・5 AI-Collaborated Products Shipped**
 
 - [View Projects](#work)
 - [Let's Connect](#contact)
----
-
-## Vibe Coding {#vibe-coding .projects}
-
-> Built end-to-end with AI
-
-### Scratchy
-
-An auto-grader for middle-school Scratch homework. It **actually runs each student's project** in the background and compares it with the reference solution, so students see a score breakdown the moment they submit; I review and adjust before grades are released. All 8 of my 8th-grade classes now submit their Scratch homework here.
-
-#EdTech #AutoGrading #AICollaboration
-
-![Project cover](images/Scratchy/index.png)
-
-### 課程網站模板 Teaching Site Template
-
-I stripped the course content out of my everyday teaching site and turned it into a **public template**: following the guide, a teacher with no coding background can set up their own course site in about 30 minutes, for any subject. It comes with an admin panel, per-class content, and ready-made prompts to paste into an AI chatbot.
-
-#PublicTemplate #NonTechnicalUsers #GitHubPages
-
-![Project cover](images/Teaching_Template/index.png)
-
-### Sophavia
-
-A learning manager for self-directed learners that keeps goals, study plans, notes, and resources in one place, now live. To address the strongest pain point from interviews, low motivation, I added LINE reminders, spaced review of mistakes, and a "wisdom forest" where **each goal grows its own golden rain tree** from logged study hours.
-
-#SelfLearning #Gamification #ProductIteration
-
-![Project cover](images/Sophavia/index.png)
-
-### Portfolio System
-
-Content-managed in Markdown and turned into a live site by a **custom build script**, keeping updates simple and visually consistent.
-
-#MarkdownCMS #StaticSiteGenerator #AICollaboration
-
-![Project cover](images/Portfolio/index.png)
-
-### Petal Log
-
-A minimal period-tracking site built by combining UX methods with **AI Vibe Coding** — from prototype straight to a shipped MVP.
-
-#VibeCoding #UserResearch #MVP
-
-![Project cover](images/petal.jpg)
-
 ---
 
 ## Work {#work .projects}
@@ -64,7 +18,7 @@ A minimal period-tracking site built by combining UX methods with **AI Vibe Codi
 
 ### 柔雅老師的資訊柑仔店 Lola's IT Class Website
 
-Built a usability test into my junior high IT lessons, found where students got stuck across **18 classes**, and shipped the redesign myself.
+Built a usability test into my junior high IT lessons, run with **18 classes**. On the 8th-grade homework-submission task, **124 students said they found it; only 70 actually had**. I turned the findings into a redesign and shipped it myself.
 
 #UsabilityTesting #UserResearch #AICollaboration
 
@@ -101,6 +55,53 @@ Redesigned an e-commerce comparison feature, lifting task completion to **97%** 
 #ServiceBlueprint #UsabilityTesting #EcommerceUX
 
 ![Project cover](images/Innovation_and_Design_Thinking/index.png)
+
+---
+
+## Built with AI {#vibe-coding .projects}
+
+> Designed, built, and tested end to end
+
+### Scratchy
+
+An auto-grader for middle-school Scratch homework. It **actually runs each student's project** in the background and compares it with the reference solution, so students see a score breakdown the moment they submit; I review and adjust before grades are released. All 8 of my 8th-grade classes now submit their Scratch homework here.
+
+#EdTech #AutoGrading #AICollaboration
+
+![Project cover](images/Scratchy/index.png)
+
+### 課程網站模板 Teaching Site Template
+
+**In progress.** Other teachers wanted a course site too, so I started by interviewing the first user, a junior high teacher with no coding background. She had content; posting it just felt like a hassle. That set the design principle, **“uploading should be easier than not uploading,”** which I turned into a sitemap, feature priorities, and a permission matrix. Next up: a rough prototype, to see how long one real update takes her.
+
+#UserInterview #InformationArchitecture #NonTechnicalUsers
+
+![Project cover](images/Teaching_Template/index.png)
+
+### Sophavia
+
+A learning manager for self-directed learners that keeps goals, study plans, notes, and resources in one place, now live. Starting from my own struggle to stay motivated while self-studying, I added LINE reminders, spaced review of mistakes, and a "wisdom forest" where **each goal grows its own golden rain tree** from logged study hours.
+
+#SelfLearning #Gamification #ProductIteration
+
+![Project cover](images/Sophavia/index.png)
+
+### Portfolio System
+
+Content-managed in Markdown and turned into a live site by a **custom build script**, keeping updates simple and visually consistent.
+
+#MarkdownCMS #StaticSiteGenerator #AICollaboration
+
+![Project cover](images/Portfolio/index.png)
+
+### Petal Log
+
+A minimal period-tracking site built by combining UX methods with **AI Vibe Coding** — from prototype straight to a shipped MVP.
+
+#VibeCoding #UserResearch #MVP
+
+![Project cover](images/petal.jpg)
+
 ---
 
 ## About {#about .about}
@@ -136,7 +137,7 @@ In design, I believe understanding the real need matters more than rushing to a 
 
 ### Mastered: Vibe Coding in Practice
 
-Built six real, shipped products from zero to one: this portfolio site, Petal Log, the course website I use in class every day, a public template spun off from it, Scratchy for grading Scratch homework, and Sophavia for self-learners. Along the way I settled into a repeatable process: write the spec and decision records first, split the work into small tasks, put each one through code review and automated tests, and only call it done after I've used it myself.
+Built five real, shipped products from zero to one: this portfolio site, Petal Log, the course website I use in class every day, Scratchy for grading Scratch homework, and Sophavia for self-learners. I'm also turning the course website into a template other teachers can use. Along the way I settled into a repeatable process: write the spec and decision records first, split the work into small tasks, put each one through code review and automated tests, and only call it done after I've used it myself.
 
 ### In Progress: Systematic Deepening
 
