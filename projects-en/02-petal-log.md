@@ -11,7 +11,7 @@ Petal Log aims to be a menstrual cycle tracking tool that is "quick to log, clea
 ## Project Snapshot
 
 | Role | Team | Project Duration | Tools |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | Product Designer / AI Builder | Solo Project | 2026/07 - Present | Design Thinking, Figma, AI Coding Tools |
 
 ---
@@ -365,7 +365,9 @@ What Petal Log set out to solve isn't "not enough features"—it's "too many fea
 
 I've currently used automated browser testing (Playwright) to walk through the full flow—first-use onboarding, quick logging, calendar color-filling, prediction calculation, editing/deleting, and settings toggles—to confirm every feature is actually operable, not just apparently done. Along the way, I actually caught and fixed two real logic bugs: one where manually entering a record with a future date made the "current cycle day" disappear due to referencing the wrong cycle; and another where selecting a date briefly showed the wrong default flow-level value because a component wasn't remounting correctly.
 
-I've also written a complete usability-testing protocol, planning 11 tasks (first-use onboarding, quick logging, understanding predictions, backfilling/editing entries, finding the symptom feature, customizing symptoms and notes, cycle-phase colors, reminders and chart statistics, cloud sync, anomaly alerts and report export, and free exploration). For the design choice of "advanced features collapsed/off by default," I specifically designed discoverability-verification tasks, along with a quantitative metrics template and P0/P1/P2 issue-severity criteria. The cloud sync task additionally verifies how much users trust an account-free mechanism like the "sync code," replacing what used to be a hypothetical interview question, since that feature has moved from the planning stage to an actual interface. I haven't yet recruited real users to run this.
+I've also written a complete usability-testing protocol, planning 11 tasks (first-use onboarding, quick logging, understanding predictions, backfilling/editing entries, finding the symptom feature, customizing symptoms and notes, cycle-phase colors, reminders and chart statistics, cloud sync, anomaly alerts and report export, and free exploration). For the design choice of "advanced features collapsed/off by default," I specifically designed discoverability-verification tasks, along with a quantitative metrics template and P0/P1/P2 issue-severity criteria. The cloud sync task additionally verifies how much users trust an account-free mechanism like the "sync code," replacing what used to be a hypothetical interview question, since that feature has moved from the planning stage to an actual interface.
+
+In July and August 2026, two people completed the test through a self-serve form. Both finished every task, with no blocking issues. The finding to watch is the cloud sync code: one found it easier than remembering a password, while the other wasn't used to it and wanted a regular account login. The gap is in expectations, not in operation, so I'm considering a one-line explanation on the sync setup screen. With only two participants, I treat this as direction, not proof.
 
 ### Results
 
@@ -373,7 +375,7 @@ I went from a design document straight to a publicly browsable MVP website in on
 
 ### Future Improvements
 
-- Following the completed usability-testing protocol, recruit real users matching both the primary and secondary personas to run actual tests, prioritizing verification of whether "symptom feature collapsed/off by default" and the new "cloud sync code mechanism" have sacrificed discoverability and trust, and whether assumptions like "first-use guidance appears only once" and "auto-filling subsequent days" actually reduce the burden of use
+- Following the completed usability-testing protocol, recruit more users matching the primary and secondary personas, prioritizing verification of whether "symptom feature collapsed/off by default" and the new "cloud sync code mechanism" have sacrificed discoverability and trust, and whether assumptions like "first-use guidance appears only once" and "auto-filling subsequent days" actually reduce the burden of use
 - After accumulating more real-world data, revisit the accuracy of the prediction algorithm, adjust how average cycle/period length is calculated as needed, and evaluate whether outliers should be excluded
 - Implement machine-readable raw data export/import (CSV/JSON) so users can keep their own copies or import into other tools for analysis
 - Evaluate whether to upgrade reminder notifications to true background push (requiring an extended Supabase setup: subscriptions table + Edge Function + scheduler), and continue planning around the remaining MoSCoW Should-have item (mood tracking) and Could-have items (wearable device connection, widget)

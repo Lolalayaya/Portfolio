@@ -382,6 +382,14 @@ function renderProcess(section) {
   const tag = section.blocks.find((block) => block.type === "quote");
   const steps = section.blocks.find((block) => block.type === "list" && block.ordered);
   const items = steps ? steps.items : [];
+  // "Stage — example" items render as rows; plain items keep the arrow chain.
+  if (items.length && items.every((item) => item.includes(" — "))) {
+    const rows = items.map((item) => {
+      const split = item.indexOf(" — ");
+      return `<li><h3>${inline(item.slice(0, split))}</h3><p>${inline(item.slice(split + 3))}</p></li>`;
+    }).join("");
+    return `<section id="${section.id}" class="${section.className}"><div class="wrap">${tag ? renderBlock(tag) : ""}<h2>${inline(section.text)}</h2><ol class="process-steps">${rows}</ol></div></section>`;
+  }
   const flow = items.map((item, index) => {
     const step = `<span class="flow-step">${inline(item)}</span>`;
     return index < items.length - 1 ? `${step}<span class="flow-arrow">→</span>` : step;

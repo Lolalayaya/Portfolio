@@ -112,6 +112,8 @@ A minimal period-tracking site built by combining UX methods with **AI Vibe Codi
 
 I define problems through user research, then use AI collaboration to turn the design into a product that actually ships — that's how I'd position myself right now.
 
+I graduated in Information Management from Fu Jen Catholic University and completed its micro-program in cross-disciplinary healthcare service design thinking. I now teach IT at a junior high school as a contract teacher, so my users are the students I see every day.
+
 When making decisions, I like to think through several directions on my own first, then talk it through with others, converging on an answer from where those views overlap; once I truly believe in something, I won't settle for a lukewarm compromise — I'd rather take the time to make the case until the consensus lands where I originally thought it should.
 
 Friends tease me for "having a lot of stuff," but there's always a system behind how it's arranged — that instinct to want to collect everything, but keep it organized, is probably also why I fell into information architecture in the first place.
@@ -167,13 +169,13 @@ I treat AI as a discussion partner: think through the problem framing first, the
 
 > Design process
 
-1. Observe
-2. Research
-3. Define
-4. Ideate
-5. Prototype
-6. Test
-7. Iterate
+1. Clarify the need — **Teaching Site Template**: my first user couldn't name a clear need, so I asked how she works today before deciding what to build.
+2. Stakeholder interviews — **Quest for Home Safety**: interviewed insurance agents, turned the findings into user stories, and found the pain point: scattered data that is slow to compare.
+3. Strategy and goals — **The Nurture Way**: ranked needs by opportunity score and set the goal on preventing wrong breastfeeding knowledge.
+4. Information architecture — **Teaching Site Template**: turned the interview into a sitemap, feature priorities, and a permission matrix.
+5. User flow — **Quest for Home Safety**: cut the flow to its shortest path: pick a category → enter client data → decision tree → see recommended products.
+6. Prototype — **Petal Log**: once the IA and user flow were set, I built them straight into a working web page, so the prototype was the MVP.
+7. Design validation — **Lola's IT Class Website**: ran task tests with 18 classes, ranked fixes by strength of evidence and reach, then shipped the redesign myself.
 
 ---
 
