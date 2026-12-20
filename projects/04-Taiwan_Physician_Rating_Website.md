@@ -12,7 +12,7 @@
 
 | Role | Team | Project Duration | Tools | System Scope |
 | --- | --- | --- | --- | --- |
-| Product Designer / Frontend Developer | 8 人（資管、資工、心理、德語系成員） | 2023.09 – 2023.12 | 敏捷開發、Persona、便利貼、Figma、FB Ads | 醫生評價瀏覽、討論區發文、點數兌換 |
+| Product Owner / UX Designer / Frontend Developer | 8 人（資管、資工、心理、德語系成員） | 2023.09 – 2023.12 | 敏捷開發、Persona、便利貼、Figma、FB Ads | 醫生評價瀏覽、討論區發文、點數兌換 |
 
 ---
 

@@ -12,7 +12,7 @@ Completed a medical platform prototype, validating the navigation structure thro
 
 | Role | Team | Project Duration | Tools | System Scope |
 | --- | --- | --- | --- | --- |
-| Product Designer / Frontend Developer | 8 people (members from Information Management, Computer Science, Psychology, and German departments) | 2023.09 – 2023.12 | Agile development, Persona, sticky notes, Figma, FB Ads | Browsing physician reviews, forum posting, points redemption |
+| Product Owner / UX Designer / Frontend Developer | 8 people (members from Information Management, Computer Science, Psychology, and German departments) | 2023.09 – 2023.12 | Agile development, Persona, sticky notes, Figma, FB Ads | Browsing physician reviews, forum posting, points redemption |
 
 ---
 
