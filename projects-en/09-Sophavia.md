@@ -1,0 +1,148 @@
+# Sophavia
+
+> Project Type: Product Design / Gamification / AI-Assisted Development
+
+A learning manager that keeps goals, study plans, notes, and resources in one place. This case study follows how I used my own experience, round by round, to answer one question: I built the tool, so why did I still not want to open it?
+
+![Project cover](../images/Sophavia/index.png "Sophavia home and study plan")
+
+---
+
+## Project Snapshot
+
+| Role | Team | Project Duration | Tools | System Scope |
+| --- | --- | --- | --- | --- |
+| Product Design / Research / Development | Solo project (AI-assisted) | 2026/08 - Present | Figma, Google Stitch, Next.js, Supabase, Claude Code | Live website |
+
+---
+
+## Context
+
+### Project Background
+
+When you teach yourself, nobody sets your schedule or checks your progress. Goals stall at "when I have time," notes and progress scatter across tools, and the plan fades away.
+
+[Sophavia](https://sophavia.vercel.app) (sign-up required) brings goals, study plans, notes, and resources together, then tries to give people a reason to come back.
+
+### Target Users
+
+Self-directed learners preparing for an exam or picking up a new skill, who have to plan their own progress.
+
+**I'm the first user.** The only interview completed so far is with myself, and the persona is based on it. This is a self-study project, so its findings can't yet speak for other learners.
+
+### Project Goals
+
+- Make it easier to start studying each day
+- Use gamification to sustain motivation without turning the tool into a source of pressure
+- Test the design through my own use, then decide what to change next
+
+---
+
+## Research & Insights
+
+### Key Findings / Main Problems
+
+1. **Low motivation stood out most**: two interview questions weren't about motivation, yet both answers came back to it: "I often feel unmotivated" and "I need to find motivation to keep learning."
+2. **Not knowing where to start**: the obstacle wasn't a lack of resources, but not knowing the first step.
+3. **Fear of the tool becoming a burden**: it should be "a helper, not the cause of the trouble."
+
+### Key Insights
+
+The first and third findings pull against each other. **The stronger the nudge, the better it brings people back, and the more likely it is to feel like pressure.** Every round since has worked on that trade-off.
+
+---
+
+## Design Process
+
+### Round 1: Connect the Learning Flow
+
+I started with four modules: goals, study plans, resources, and notes. The only game mechanic was a daily streak, because it could be calculated from completed study tasks without adding any steps.
+
+During visual design, I checked text contrast across the palette. White text on the amber button measured only 2.93:1, below WCAG AA, so I switched to dark navy text and raised it to 5.72:1.
+
+### Round 2: Make Starting Easier
+
+I assumed I wasn't opening Sophavia because I forgot, or because starting took too much effort. So I added:
+
+- **Today's tasks**: see what to do as soon as the home page opens
+- **Just 5 minutes**: start a timer without deciding what to study first
+- **Streak freezes**: cover a missed day or two automatically, so one gap doesn't end everything
+- **Calendar subscription**: bring study plans into a calendar I already check
+
+![Today's tasks and the 5-minute start](../images/Sophavia/today.png "Today's tasks and the 5-minute start")
+
+### Round 3: Let the Reminder Come to Me
+
+About 10 days after launch, I still didn't feel motivated to open it every day.
+
+The problem wasn't missing features. **Every mechanic lived inside the site, so none of them could reach me unless I opened it.** Round 3 added two things:
+
+- **A Taiwan golden rain tree that can wither**: it grows when I study and droops or yellows when I don't, but it never dies, and it recovers once I return
+- **Evening reminders through LINE or browser push**: sent only if I haven't studied that day, with a message about how the tree is doing
+
+![The wisdom tree and daily streak](../images/Sophavia/tree.png "The wisdom tree and daily streak")
+
+### Round 4: From Fear of Loss to Visible Growth
+
+After using it, I found a single tree wasn't clear enough. It looked much the same every day and didn't show which goal my time had gone to.
+
+So I redesigned it as a **wisdom forest**: one tree per goal, growing taller with study time and slowly aging once it reaches full height. Trees on screen no longer wither when I skip a day.
+
+![The wisdom forest](../images/Sophavia/forest.png "The wisdom forest: one tree per goal (development version)")
+
+*The forest is built but not yet live. This image is from the development version.*
+
+### Key Design Decisions
+
+**Mechanics that create pressure are allowed, but users must be able to turn them off.**
+
+Streaks, overdue tasks, and a withering tree all rely on not wanting to lose something. I considered avoiding them entirely, but that would leave the biggest problem, low motivation, mostly unsolved. I also didn't want to use every trick available just to bring people back.
+
+The rule I settled on: every mechanic like this ships with an off switch. Turning it off only hides it or stops the reminders. The record stays.
+
+![Gamification controls](../images/Sophavia/settings.png "Gamification controls")
+
+---
+
+## Impact
+
+### Results
+
+- The site is live, with sign-up by email or Google account
+- Three rounds have shipped, and the fourth is built
+- Every game mechanic is listed with the motivation it uses and how to turn it off
+
+This is what I've built. **It isn't yet evidence that people keep learning for longer.** I'm still observing that.
+
+### Testing Approach
+
+Each feature has a recorded launch date, so I can compare completed tasks and actual study time across periods. Pre- and post-surveys are ready too, covering motivation, pressure, and whether anyone turned a mechanic off.
+
+During the observation period, the free database paused itself and the site was down for about a week. I'll exclude that time so an outage isn't mistaken for lost motivation. A daily job now keeps it from pausing again.
+
+---
+
+## Reflection
+
+### Current Limitations
+
+- I'm the only research participant so far, and also the designer, so full objectivity is hard.
+- No one else has done a usability test yet.
+- Some features launched on the same day, which makes their effects hard to separate.
+
+### What I Would Do Differently
+
+- Interview at least two or three other learners before building more features.
+- Launch one major mechanic at a time, for clearer before-and-after comparisons.
+
+### Key Learnings
+
+- "It works" and "I want to open it" are different things. Design for retention has to show up where people already look.
+- Stronger gamification isn't always better. Letting people decide how much pressure to accept is part of the design.
+
+### Skills Demonstrated
+
+- Product design: turning usage feedback into iterations, feature trade-offs, and prioritization
+- Gamification: analyzing motivation with the Octalysis framework and setting an opt-out rule
+- Research planning: period comparison, pre- and post-surveys, documented limitations
+- Development: Next.js, Supabase, LINE reminders, browser push

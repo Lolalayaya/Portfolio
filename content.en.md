@@ -82,9 +82,7 @@ An auto-grader for middle-school Scratch homework. It **actually runs each stude
 
 ### Sophavia
 
-A learning manager for self-directed learners that keeps goals, study plans, notes, and resources in one place, now live. Starting from my own struggle to stay motivated while self-studying, I added LINE reminders, spaced review of mistakes, and a "wisdom forest" where **each goal grows its own golden rain tree** from logged study hours.
-
-[Visit Sophavia (sign-up required)](https://sophavia.vercel.app)
+A learning manager for self-directed learners that keeps goals, study plans, notes, and resources in one place, now live. Starting from my own struggle to stay motivated while self-studying, I added LINE reminders, spaced review of mistakes, and **a golden rain tree that grows or droops with my study habits**.
 
 #SelfLearning #Gamification #ProductIteration
 
