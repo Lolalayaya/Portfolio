@@ -74,6 +74,8 @@ An auto-grader for middle-school Scratch homework. It **actually runs each stude
 
 **In progress.** Other teachers wanted a course site too, so I started by interviewing the first user, a junior high teacher with no coding background. She had content; posting it just felt like a hassle. That set the design principle, **“uploading should be easier than not uploading,”** which I turned into a sitemap, feature priorities, and a permission matrix. Next up: a rough prototype, to see how long one real update takes her.
 
+*Case study in progress*
+
 #UserInterview #InformationArchitecture #NonTechnicalUsers
 
 ![Project cover](images/Teaching_Template/index.png)
@@ -81,6 +83,8 @@ An auto-grader for middle-school Scratch homework. It **actually runs each stude
 ### Sophavia
 
 A learning manager for self-directed learners that keeps goals, study plans, notes, and resources in one place, now live. Starting from my own struggle to stay motivated while self-studying, I added LINE reminders, spaced review of mistakes, and a "wisdom forest" where **each goal grows its own golden rain tree** from logged study hours.
+
+[Visit Sophavia (sign-up required)](https://sophavia.vercel.app)
 
 #SelfLearning #Gamification #ProductIteration
 

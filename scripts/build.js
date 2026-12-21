@@ -365,7 +365,11 @@ function renderCardSection(section, kind) {
     }
     if (kind === "projects") {
       const href = projectHrefForTitle(card.title, index);
-      const body = `<div class="proj-thumb">${image ? inline(image.text) : "Project image"}</div><div class="proj-body"><h3>${inline(card.title)}</h3>${text ? renderBlock(text) : ""}${tagsHtml}</div>`;
+      // Optional second paragraph: a status or an external link. Kept out of cards that are
+      // themselves links, since an <a> can't be nested inside another <a>.
+      const note = card.blocks.find((block) => block !== text && block.type === "paragraph" && !block.text.startsWith("![") && !isTagLine(block));
+      const noteHtml = note && !href ? `<p class="proj-note">${inline(note.text)}</p>` : "";
+      const body = `<div class="proj-thumb">${image ? inline(image.text) : "Project image"}</div><div class="proj-body"><h3>${inline(card.title)}</h3>${text ? renderBlock(text) : ""}${noteHtml}${tagsHtml}</div>`;
       return `<article class="proj-card">${href ? `<a class="proj-link" href="${href}">${body}</a>` : body}</article>`;
     }
     if (kind === "journal") {

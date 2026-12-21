@@ -315,6 +315,9 @@ section.is-visible .life-grid > *:nth-child(6) { transition-delay: 300ms; }
 .proj-thumb img { width: 100%; height: 100%; object-fit: contain; }
 .proj-body { padding: 24px; }
 .proj-body h3 { font-size: 21px; margin-bottom: 8px; }
+.proj-body .proj-note { margin-top: 10px; font-size: 14px; font-weight: 700; }
+.proj-body .proj-note em { font-style: normal; }
+.proj-body .proj-note a { position: relative; z-index: 3; text-decoration: underline; text-underline-offset: 3px; }
 .proj-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .tag-pill { background: var(--tint-plum); border: none; border-radius: 100px; padding: 4px 12px; font-size: 12px; font-weight: 800; color: var(--text-plum); }
 
