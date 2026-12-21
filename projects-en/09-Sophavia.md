@@ -4,7 +4,7 @@
 
 A learning manager that keeps goals, study plans, notes, and resources in one place. This case study follows how I used my own experience, round by round, to answer one question: I built the tool, so why did I still not want to open it?
 
-![Project cover](../images/Sophavia/index.png "Sophavia home and study plan")
+![Project cover](../images/Sophavia/index.png "The wisdom forest on the Sophavia home page, and the goals list")
 
 ---
 
@@ -80,23 +80,25 @@ The problem wasn't missing features. **Every mechanic lived inside the site, so 
 - **A Taiwan golden rain tree that can wither**: it grows when I study and droops or yellows when I don't, but it never dies, and it recovers once I return
 - **Evening reminders through LINE or browser push**: sent only if I haven't studied that day, with a message about how the tree is doing
 
-![The wisdom tree and daily streak](../images/Sophavia/tree.png "The wisdom tree and daily streak")
+![The wisdom tree and daily streak](../images/Sophavia/tree.png "The Round 3 wisdom tree and daily streak")
 
 ### Round 4: From Fear of Loss to Visible Growth
 
 After using it, I found a single tree wasn't clear enough. It looked much the same every day and didn't show which goal my time had gone to.
 
-So I redesigned it as a **wisdom forest**: one tree per goal, growing taller with study time and slowly aging once it reaches full height. Trees on screen no longer wither when I skip a day.
+So I redesigned it as a **wisdom forest**: one tree per goal, growing taller with study time and slowly aging once it reaches full height. Each goal can have its own color, so the trees are easy to tell apart.
 
-![The wisdom forest](../images/Sophavia/forest.png "The wisdom forest: one tree per goal (development version)")
+Trees no longer yellow or wither either. After a few days without studying, the whole forest just bows slightly, then lifts again as I return. Growth already earned never shrinks.
 
-*The forest is built but not yet live. This image is from the development version.*
+![The wisdom forest](../images/Sophavia/forest.png "The wisdom forest: one tree per goal")
+
+The forest went live on December 21, 2026. It's too early to tell how well it works.
 
 ### Key Design Decisions
 
 **Mechanics that create pressure are allowed, but users must be able to turn them off.**
 
-Streaks, overdue tasks, and a withering tree all rely on not wanting to lose something. I considered avoiding them entirely, but that would leave the biggest problem, low motivation, mostly unsolved. I also didn't want to use every trick available just to bring people back.
+Streaks, overdue tasks, and a bowing tree all rely on not wanting to lose something. I considered avoiding them entirely, but that would leave the biggest problem, low motivation, mostly unsolved. I also didn't want to use every trick available just to bring people back.
 
 The rule I settled on: every mechanic like this ships with an off switch. Turning it off only hides it or stops the reminders. The record stays.
 
@@ -109,7 +111,7 @@ The rule I settled on: every mechanic like this ships with an off switch. Turnin
 ### Results
 
 - The site is live, with sign-up by email or Google account
-- Three rounds have shipped, and the fourth is built
+- All four rounds are live, the latest being the wisdom forest
 - Every game mechanic is listed with the motivation it uses and how to turn it off
 
 This is what I've built. **It isn't yet evidence that people keep learning for longer.** I'm still observing that.
