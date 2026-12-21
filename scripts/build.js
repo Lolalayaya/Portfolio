@@ -482,7 +482,7 @@ function renderProjectPage(markdown, meta = {}) {
 <header class="hero"><div class="wrap">${tag ? `<span class="eyebrow">${inline(tag.text.replace(/^Project Type:\s*/i, ""))}</span>` : ""}<h1>${inline(hero.title)}</h1>${summary ? `<p class="summary">${inline(summary.text)}</p>` : ""}<div class="cover">${image ? inline(image.text) : "Project Cover Image"}</div></div></header>
 ${snapshot ? `<section id="${snapshot.id}" class="snapshot"><div class="wrap"><h2>${inline(snapshot.text)}</h2>${snapshot.blocks.map(renderBlock).join("")}</div></section>` : ""}
 ${bodySections.map(renderProjectSection).join("\n")}
-<section><div class="wrap"><div class="back-row">${meta.previous ? `<a class="btn-outline" href="${meta.previous}.html">Previous Project</a>` : `<span></span>`}<a class="btn-outline" href="${homeHref}">Back to Work</a>${meta.next ? `<a class="btn-outline" href="${meta.next}.html">Next Project</a>` : `<span></span>`}</div></div></section>
+<section><div class="wrap"><div class="back-row">${meta.previous ? `<a class="btn-outline" href="${meta.previous}.html">Previous Project</a>` : `<span></span>`}<a class="btn-outline" href="${homeHref}">${escapeHtml(meta.backLabel || "Back to Work")}</a>${meta.next ? `<a class="btn-outline" href="${meta.next}.html">Next Project</a>` : `<span></span>`}</div></div></section>
 </main>
 <footer><div class="wrap">Designed & coded by Lola Tseng.</div></footer>
 <script src="../scripts/reveal.js"></script>
@@ -510,6 +510,21 @@ function readProjectPages(dir) {
     });
 }
 
+// Case studies in the order their cards appear on the home page, each with the id of the section
+// its card sits in. Pages without a card come last, in file order.
+function orderProjectPages(pages, homeMarkdown) {
+  const { sections } = splitDocument(parseBlocks(homeMarkdown));
+  const ordered = [];
+  sections.filter((section) => (section.className || "").split(/\s+/).includes("projects")).forEach((section) => {
+    collectCards(section).forEach((card) => {
+      const page = pages.find((item) => item.title.trim().toLowerCase() === card.title.trim().toLowerCase());
+      if (page) ordered.push({ ...page, sectionId: section.id });
+    });
+  });
+  const rest = pages.filter((page) => !ordered.some((item) => item.slug === page.slug));
+  return [...ordered, ...rest.map((page) => ({ ...page, sectionId: "work" }))];
+}
+
 let currentLangSuffix = "";
 
 function projectHrefForTitle(title, index) {
@@ -521,6 +536,10 @@ function projectHrefForTitle(title, index) {
   const hasEn = enProjectPages.some((entry) => entry.slug === project.slug);
   const suffix = currentLangSuffix === ".en" && hasEn ? ".en" : "";
   return `case-studies/${project.slug}${suffix}.html`;
+}
+
+function backLabelFor(sectionId) {
+  return sectionId === "vibe-coding" ? "Back to AI Projects" : "Back to Work";
 }
 
 function renderJournalSection(section) {
@@ -629,8 +648,9 @@ ${isServe ? `<script src="scripts/live-reload.js"></script>` : ""}
 
 function build() {
   fs.mkdirSync(caseStudiesDir, { recursive: true });
-  projectPages = readProjectPages(projectsDir);
+  projectPages = orderProjectPages(readProjectPages(projectsDir), fs.readFileSync(sourcePath, "utf8"));
   enProjectPages = readProjectPages(enProjectsDir);
+  if (fs.existsSync(enSourcePath)) enProjectPages = orderProjectPages(enProjectPages, fs.readFileSync(enSourcePath, "utf8"));
   currentImageBaseDir = caseStudiesDir;
   projectPages.forEach((project, index) => {
     const previous = projectPages[index - 1]?.slug || "";
@@ -640,7 +660,8 @@ function build() {
       previous,
       next,
       lang: "zh-Hant",
-      homeHref: "../index.html#work",
+      homeHref: `../index.html#${project.sectionId}`,
+      backLabel: backLabelFor(project.sectionId),
       altHref: hasEn ? `${project.slug}.en.html` : "",
       altLabel: "EN",
     }), "utf8");
@@ -653,7 +674,8 @@ function build() {
       previous: previous ? `${previous}.en` : "",
       next: next ? `${next}.en` : "",
       lang: "en",
-      homeHref: "../index-en.html#work",
+      homeHref: `../index-en.html#${project.sectionId}`,
+      backLabel: backLabelFor(project.sectionId),
       altHref: `${project.slug}.html`,
       altLabel: "中文",
     }), "utf8");
