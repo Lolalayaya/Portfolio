@@ -4,7 +4,7 @@
 
 A learning manager that keeps goals, study plans, notes, and resources in one place. This case study follows how I used my own experience, round by round, to answer one question: I built the tool, so why did I still not want to open it?
 
-![Project cover](../images/Sophavia/index.png "The wisdom forest on the Sophavia home page, and the goals list")
+![Project cover](../images/Sophavia/index.png "The wisdom forest on the Sophavia home page, and this week's tree rings")
 
 ---
 
@@ -92,13 +92,24 @@ Trees no longer yellow or wither either. After a few days without studying, the 
 
 ![The wisdom forest](../images/Sophavia/forest.png "The wisdom forest: one tree per goal")
 
-The forest went live on December 21, 2026. It's too early to tell how well it works.
+After launch, I brought other study records onto the trees too:
+
+- **Notes hang lanterns, finished milestones bloom**, so a tree remembers what I did, not just how many hours I put in
+- **Overdue tasks become fallen leaves under the tree**: a reminder only, never affecting the tree itself. Hiding overdue tasks in settings hides the leaves as well
+- **A "This week" view**: either a nursery (one row per goal, a sapling for each day I study) or tree rings (one ring per week, wider the more I study)
+- **Growth animation**: when I finish a task, the tree grows and the ring widens, so studying today is something I can see
+
+I also reorganized the home page. The forest, the week view, and the streak now share one card, with today's tasks right below, so opening the site shows what to do today.
+
+![This week as tree rings](../images/Sophavia/rings.png "This week, shown as tree rings: one ring per week")
+
+The forest went live on December 21, 2026, and these additions followed the next day. It's too early to tell how well they work.
 
 ### Key Design Decisions
 
 **Mechanics that create pressure are allowed, but users must be able to turn them off.**
 
-Streaks, overdue tasks, and a bowing tree all rely on not wanting to lose something. I considered avoiding them entirely, but that would leave the biggest problem, low motivation, mostly unsolved. I also didn't want to use every trick available just to bring people back.
+Streaks, overdue tasks, fallen leaves, and a bowing tree all rely on not wanting to lose something. I considered avoiding them entirely, but that would leave the biggest problem, low motivation, mostly unsolved. I also didn't want to use every trick available just to bring people back.
 
 The rule I settled on: every mechanic like this ships with an off switch. Turning it off only hides it or stops the reminders. The record stays.
 
