@@ -4,7 +4,7 @@
 
 A learning manager that keeps goals, study plans, notes, and resources in one place. This case study follows how I used my own experience, round by round, to answer one question: I built the tool, so why did I still not want to open it?
 
-![Project cover](../images/Sophavia/index.png "The wisdom forest on the Sophavia home page, and this week's tree rings")
+![Project cover](../images/Sophavia/index.png "The wisdom forest on the Sophavia home page, and the fruit collection")
 
 ---
 
@@ -98,12 +98,31 @@ After launch, I brought other study records onto the trees too:
 - **Overdue tasks become fallen leaves under the tree**: a reminder only, never affecting the tree itself. Hiding overdue tasks in settings hides the leaves as well
 - **A "This week" view**: either a nursery (one row per goal, a sapling for each day I study) or tree rings (one ring per week, wider the more I study)
 - **Growth animation**: when I finish a task, the tree grows and the ring widens, so studying today is something I can see
+- **Marimba sounds**: finishing a task, writing a note, or reaching a milestone plays a short real marimba recording. Sound is off by default and can be turned on in settings
 
 I also reorganized the home page. The forest, the week view, and the streak now share one card, with today's tasks right below, so opening the site shows what to do today.
 
 ![This week as tree rings](../images/Sophavia/rings.png "This week, shown as tree rings: one ring per week")
 
 The forest went live on December 21, 2026, and these additions followed the next day. It's too early to tell how well they work.
+
+### Round 5: Let Finished Goals Stay
+
+Reviewing the design with the Octalysis framework, I noticed the tool had nothing for what happens after a goal is done. Once a goal was achieved, its tree simply left the forest, and the effort seemed to go with it.
+
+I prototyped two directions: turning the tree into a fruit for a collection, or moving the whole tree to a separate forest. I liked the fruit but didn't want the tree to disappear, so I kept both:
+
+- **A fruit in the collection**: its size, color depth, and pattern come from total study time, notes, and milestones, so no two fruits look alike
+- **The tree moves to a distant hillside**: a finished goal becomes a small tree behind the forest, with its fruit on a branch
+- **A record for each goal**: clicking a hillside tree or a fruit shows the start and end dates, total study time, and the tree as it was on the day the goal was finished
+
+![The fruit collection](../images/Sophavia/collection.png "The collection: one fruit for each finished goal")
+
+![A finished goal's record](../images/Sophavia/record.png "Opening a fruit shows the goal's record")
+
+The collection **doesn't show a row of empty slots**, just one "next one" slot at the end. Empty slots can spark the urge to collect, but they can also turn into pressure.
+
+The fruit collection went live on December 23, 2026.
 
 ### Key Design Decisions
 
@@ -122,7 +141,7 @@ The rule I settled on: every mechanic like this ships with an off switch. Turnin
 ### Results
 
 - The site is live, with sign-up by email or Google account
-- All four rounds are live, the latest being the wisdom forest
+- All five rounds are live, the latest turning finished goals into fruit
 - Every game mechanic is listed with the motivation it uses and how to turn it off
 
 This is what I've built. **It isn't yet evidence that people keep learning for longer.** I'm still observing that.
